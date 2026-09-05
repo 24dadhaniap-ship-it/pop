@@ -1,0 +1,6 @@
+# Nixpacks build configuration (used by Railway)
+# Pins the Node.js version — Next.js 16 requires Node >= 20.9.
+
+[variables]
+NODE_VERSION = "22"
+NIXPACKS_NODE_VERSION = "22"
